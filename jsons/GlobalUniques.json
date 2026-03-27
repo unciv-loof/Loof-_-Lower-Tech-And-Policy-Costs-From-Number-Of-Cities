@@ -1,0 +1,7 @@
+{
+	"name": "Global uniques",
+	"uniques": [
+		"Each city founded increases Science cost of Technologies [25]% less than normal",
+		"Each city founded increases culture cost of policies [50]% less than normal"
+	]
+}
